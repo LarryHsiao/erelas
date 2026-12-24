@@ -1,52 +1,52 @@
 {
   "v": 1,
   "source": "TWSE",
-  "asOf": "2026-12-23T22:25:59+08:00",
+  "asOf": "2026-12-24T22:26:55+08:00",
   "index": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "name": "發行量加權股價指數",
-    "close": 38667.49,
-    "change": -853.2,
-    "changePct": -2.16
+    "close": 37271.13,
+    "change": -1396.36,
+    "changePct": -3.61
   },
   "ticker": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "items": [
       {
         "name": "電子工業類指數",
-        "close": 2411.5,
-        "change": -60.53,
-        "changePct": -2.45
+        "close": 2308.26,
+        "change": -103.24,
+        "changePct": -4.28
       },
       {
         "name": "半導體類指數",
-        "close": 1333.76,
-        "change": -30.42,
-        "changePct": -2.23
+        "close": 1278.45,
+        "change": -55.31,
+        "changePct": -4.15
       },
       {
         "name": "金融保險類指數",
-        "close": 2946.08,
-        "change": -50.02,
-        "changePct": -1.67
+        "close": 2916.65,
+        "change": -29.43,
+        "changePct": -1.0
       },
       {
         "name": "臺灣50指數",
-        "close": 36060.69,
-        "change": -965.06,
-        "changePct": -2.61
+        "close": 34641.1,
+        "change": -1419.59,
+        "changePct": -3.94
       },
       {
         "name": "航運類指數",
-        "close": 212.09,
-        "change": -0.45,
-        "changePct": -0.21
+        "close": 208.88,
+        "change": -3.21,
+        "changePct": -1.51
       },
       {
         "name": "塑膠類指數",
-        "close": 323.34,
-        "change": -14.22,
-        "changePct": -4.21
+        "close": 315.5,
+        "change": -7.84,
+        "changePct": -2.42
       }
     ]
   },
